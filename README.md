@@ -60,17 +60,29 @@ http://127.0.0.1:5000
 
 ## 📸 Screenshots
 
-<img width="1361" height="911" alt="Screenshot 2026-08-02 124053" src="https://github.com/user-attachments/assets/c1fb4dc0-7ee2-4600-ad06-7490bc4ac16b" />
+### 🔐 Login Page
 
-<img width="1883" height="905" alt="Screenshot 2026-08-02 124147" src="https://github.com/user-attachments/assets/fed02a32-7994-41f2-9c50-8fe0f2531590" />
+<img width="1361" height="911" alt="Login Page" src="https://github.com/user-attachments/assets/c1fb4dc0-7ee2-4600-ad06-7490bc4ac16b" />
 
-<img width="1877" height="900" alt="Screenshot 2026-08-02 124239" src="https://github.com/user-attachments/assets/797d639a-7f45-47ab-aa50-6a8110003825" />
+---
 
-<img width="1879" height="905" alt="Screenshot 2026-08-02 124433" src="https://github.com/user-attachments/assets/60a80ae4-a726-4522-82e1-f8d0a8802108" />
+### 📊 Dashboard
 
-- Dashboard
-- Student List
-- Search Page
+<img width="1883" height="905" alt="Dashboard" src="https://github.com/user-attachments/assets/fed02a32-7994-41f2-9c50-8fe0f2531590" />
+
+---
+
+### 👨‍🎓 Student List
+
+<img width="1877" height="900" alt="Student List" src="https://github.com/user-attachments/assets/797d639a-7f45-47ab-aa50-6a8110003825" />
+
+---
+
+### 🔍 Search Page
+
+<img width="1879" height="905" alt="Search Page" src="https://github.com/user-attachments/assets/60a80ae4-a726-4522-82e1-f8d0a8802108" />
+
+---
 
 ## 👩‍💻 Developer
 
