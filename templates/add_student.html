@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+
+{% block title %}
+Add Student
+{% endblock %}
+
+{% block content %}
+
+<div class="container">
+
+    <h1>Add Student</h1>
+
+    <form method="POST">
+
+        <input
+            type="text"
+            name="name"
+            placeholder="Enter Student Name"
+            required>
+
+        <input
+            type="text"
+            name="roll"
+            placeholder="Enter Roll Number"
+            required>
+
+        <label>Select Branch</label>
+
+        <select name="branch" required>
+            <option value="">-- Select Branch --</option>
+            <option value="CSE">CSE</option>
+            <option value="CSIT">CSIT</option>
+            <option value="ECE">ECE</option>
+            <option value="EEE">EEE</option>
+            <option value="MECH">MECH</option>
+            <option value="CIVIL">CIVIL</option>
+        </select>
+
+        <label>Select Year</label>
+
+        <select name="year" required>
+            <option value="">-- Select Year --</option>
+            <option value="1">1st Year</option>
+            <option value="2">2nd Year</option>
+            <option value="3">3rd Year</option>
+            <option value="4">4th Year</option>
+        </select>
+
+        <button type="submit">
+            Save Student
+        </button>
+
+    </form>
+
+</div>
+
+{% endblock %}

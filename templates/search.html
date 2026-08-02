@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+
+{% block title %}
+Search Student
+{% endblock %}
+
+{% block content %}
+
+<div class="container">
+
+    <h1>
+        <i class="fa-solid fa-magnifying-glass"></i>
+        Search Student
+    </h1>
+
+    <form method="POST">
+
+        <input
+            type="text"
+            name="keyword"
+            placeholder="Search by Name, Roll, Branch or Year"
+            required>
+
+        <button type="submit">
+            <i class="fa-solid fa-search"></i>
+            Search
+        </button>
+
+    </form>
+
+    <br>
+
+    {% if message %}
+
+    <div class="error-message">
+        {{ message }}
+    </div>
+
+    {% endif %}
+
+    {% if students %}
+
+    <table>
+
+        <tr>
+            <th>S.No</th>
+            <th>Name</th>
+            <th>Roll</th>
+            <th>Branch</th>
+            <th>Year</th>
+        </tr>
+
+        {% for student in students %}
+
+        <tr>
+
+            <td>{{ loop.index }}</td>
+            <td>{{ student[1] }}</td>
+            <td>{{ student[2] }}</td>
+            <td>{{ student[3] }}</td>
+            <td>{{ student[4] }}</td>
+
+        </tr>
+
+        {% endfor %}
+
+    </table>
+
+    {% endif %}
+
+</div>
+
+{% endblock %}

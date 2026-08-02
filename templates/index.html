@@ -1,0 +1,79 @@
+{% extends "base.html" %}
+
+{% block title %}
+Home
+{% endblock %}
+
+{% block content %}
+
+<div class="container">
+
+    <h1>
+        <i class="fa-solid fa-school"></i>
+        Welcome to EduManage
+    </h1>
+
+    <p>
+        A modern web application to manage student records efficiently
+        using Flask, SQLite, HTML, and CSS.
+    </p>
+
+    <!-- ================= DASHBOARD ================= -->
+
+    <div class="dashboard">
+
+        <div class="card">
+            <i class="fa-solid fa-user-graduate"></i>
+            <h2>{{ total_students }}</h2>
+            <p>Total Students</p>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-building-columns"></i>
+            <h2>{{ total_branches }}</h2>
+            <p>Branches</p>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <h2>{{ year2 }}</h2>
+            <p>Year 2 Students</p>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <h2>{{ year3 }}</h2>
+            <p>Year 3 Students</p>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <h2>{{ year4 }}</h2>
+            <p>Year 4 Students</p>
+        </div>
+
+    </div>
+
+    <!-- ================= BRANCH STATISTICS ================= -->
+
+    <h2 class="section-title">
+        <i class="fa-solid fa-chart-column"></i>
+        Branch Statistics
+    </h2>
+
+    <div class="branch-grid">
+
+        {% for branch in branch_stats %}
+
+        <div class="branch-card">
+            <h3>{{ branch[0] }}</h3>
+            <p>{{ branch[1] }} Students</p>
+        </div>
+
+        {% endfor %}
+
+    </div>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+
+{% block title %}
+Student Details
+{% endblock %}
+
+{% block content %}
+
+<div class="container">
+
+    <div class="student-details">
+
+        <h1>
+            <i class="fa-solid fa-user-graduate"></i>
+            Student Details
+        </h1>
+
+        <div class="detail-row">
+            <strong>Name :</strong>
+            <span>{{ student[1] }}</span>
+        </div>
+
+        <div class="detail-row">
+            <strong>Roll Number :</strong>
+            <span>{{ student[2] }}</span>
+        </div>
+
+        <div class="detail-row">
+            <strong>Branch :</strong>
+            <span>{{ student[3] }}</span>
+        </div>
+
+        <div class="detail-row">
+            <strong>Year :</strong>
+            <span>{{ student[4] }}</span>
+        </div>
+
+        <br>
+
+        <div class="detail-buttons">
+
+            <a href="/students" class="export-btn">
+                <i class="fa-solid fa-arrow-left"></i>
+                Back
+            </a>
+
+            <a href="/edit/{{ student[0] }}" class="edit-page-btn">
+                <i class="fa-solid fa-pen"></i>
+                Edit
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}
