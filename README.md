@@ -1,7 +1,6 @@
 # 🎓 EduManage – Student Management System
 
-A modern Student Management System developed using Flask and SQLite.
-
+A modern web-based Student Management System built with **Python, Flask, SQLite, HTML, CSS, and Jinja2** to efficiently manage student records through a secure and user-friendly interface.
 ## ✨ Features
 
 - Secure Login Authentication
