@@ -2,22 +2,19 @@
 
 A modern Student Management System developed using Flask and SQLite.
 
-## Features
+## ✨ Features
 
-- Secure Login
-- Dashboard with Statistics
-- Add Student
-- View Student Details
-- Edit Student
-- Delete Student
+- Secure Login Authentication
+- Dashboard with Student Statistics
+- Add, View, Edit & Delete Students
 - Search Students
-- Export Student Records to CSV
+- Export Records to CSV
 - Branch-wise Statistics
 - Year-wise Student Count
-- Responsive UI
-- Logout Confirmation
+- Responsive User Interface
+- Logout Confirmation Dialog
 
-## Tech Stack
+## 🛠 Tech Stack
 
 - Python
 - Flask
@@ -27,14 +24,13 @@ A modern Student Management System developed using Flask and SQLite.
 - Jinja2
 - Font Awesome
 
-## Project Structure
+## 📁 Project Structure
 
 ```text
 Student_Management_System/
 │
 ├── static/
 │   └── style.css
-│
 ├── templates/
 │   ├── base.html
 │   ├── index.html
@@ -44,27 +40,38 @@ Student_Management_System/
 │   ├── search.html
 │   ├── edit.html
 │   └── student_details.html
-│
 ├── app.py
 ├── students.db
 └── README.md
 ```
-## How to Run
 
-1. Install Flask
+## 🚀 How to Run
 
 ```bash
 pip install flask
-```
-
-2. Run the application
-
-```bash
 py app.py
 ```
 
-3. Open your browser and visit:
+Open:
 
 ```text
 http://127.0.0.1:5000
 ```
+
+## 📸 Screenshots
+
+<img width="1361" height="911" alt="Screenshot 2026-08-02 124053" src="https://github.com/user-attachments/assets/c1fb4dc0-7ee2-4600-ad06-7490bc4ac16b" />
+
+<img width="1883" height="905" alt="Screenshot 2026-08-02 124147" src="https://github.com/user-attachments/assets/fed02a32-7994-41f2-9c50-8fe0f2531590" />
+
+<img width="1877" height="900" alt="Screenshot 2026-08-02 124239" src="https://github.com/user-attachments/assets/797d639a-7f45-47ab-aa50-6a8110003825" />
+
+<img width="1879" height="905" alt="Screenshot 2026-08-02 124433" src="https://github.com/user-attachments/assets/60a80ae4-a726-4522-82e1-f8d0a8802108" />
+
+- Dashboard
+- Student List
+- Search Page
+
+## 👩‍💻 Developer
+
+**Sindhuja Gandreti**
